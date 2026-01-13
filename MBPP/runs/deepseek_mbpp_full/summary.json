@@ -1,0 +1,16 @@
+{
+  "total": 427,
+  "passed_first": 379,
+  "pass@1": 0.887588,
+  "passed_after_patch": 379,
+  "pass_with_patch": 0.887588,
+  "model": "deepseek-chat",
+  "base_url": "https://api.deepseek.com",
+  "temperature": 0.0,
+  "max_tokens": 4096,
+  "timeout": 10.0,
+  "enable_patch": false,
+  "used_patch_count": 0,
+  "problem_file": "C:\\Users\\yingt\\Desktop\\pythonProjectMBPP\\sanitized-mbpp.json",
+  "prompt_docx": "C:\\Users\\yingt\\Desktop\\pythonProjectMBPP\\Prompt.docx"
+}
