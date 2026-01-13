@@ -1,0 +1,15 @@
+{
+  "total": 164,
+  "passed_first": 155,
+  "pass@1": 0.9451219512195121,
+  "passed_final": 155,
+  "pass_final": 0.9451219512195121,
+  "used_patch_count": 0,
+  "model": "deepseek-chat",
+  "base_url": "https://api.deepseek.com",
+  "temperature": 0.0,
+  "max_tokens": 4096,
+  "timeout": 10.0,
+  "problem_file": "C:\\Users\\yingt\\Desktop\\pythonProjectHumanEval_ET\\HumanEval_ET.jsonl",
+  "prompt_docx": "C:\\Users\\yingt\\Desktop\\pythonProjectHumanEval_ET\\Prompt.docx"
+}
