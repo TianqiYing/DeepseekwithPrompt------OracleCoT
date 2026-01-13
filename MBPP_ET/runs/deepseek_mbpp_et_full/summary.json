@@ -1,0 +1,16 @@
+{
+  "total": 974,
+  "passed": 434,
+  "pass@1": 0.4455852156057495,
+  "passed_final": 434,
+  "enable_patch": false,
+  "used_patch_count": 0,
+  "model": "deepseek-chat",
+  "base_url": "https://api.deepseek.com",
+  "temperature": 0.0,
+  "max_tokens": 4096,
+  "timeout": 10.0,
+  "problem_file": "C:\\Users\\yingt\\Desktop\\pythonProjectMBPP_ET\\MBPP_ET.jsonl",
+  "prompt_docx": "C:\\Users\\yingt\\Desktop\\pythonProjectMBPP_ET\\Prompt.docx",
+  "out_dir": "C:\\Users\\yingt\\Desktop\\pythonProjectMBPP_ET\\runs\\deepseek_mbpp_et_full"
+}
